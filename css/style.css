@@ -171,7 +171,7 @@ a { color: inherit; }
   position: relative;
   border-radius: 999px;
   background: var(--pale-blue);
-  color: var(--ink);
+  color: #5a72a3 !important;
   text-decoration: none;
   font-family: var(--serif);
   font-size: 21px;
