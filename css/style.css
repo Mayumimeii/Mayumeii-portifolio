@@ -7,8 +7,8 @@
   --pale-blue-hover: #edf4fa;
   --ink: #6d7fa2;
   --white: #fff;
-  --serif: "Gelasio", Georgia, serif;
-  --display: "Bodoni Moda", "Times New Roman", serif;
+  --serif: "Noticia Text", Georgia, serif;
+  --display: "Kelin Eator", "Noticia Text", Georgia, serif;
 }
 
 * { box-sizing: border-box; }
@@ -38,8 +38,10 @@ a { color: inherit; }
   width: 148px;
   height: 148px;
   flex: 0 0 148px;
+  aspect-ratio: 1 / 1;
   border-radius: 50%;
 }
+.profile-frame img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
 .image-slot {
   position: relative;
   overflow: hidden;
@@ -83,9 +85,9 @@ a { color: inherit; }
 .social-link svg .solid { fill: currentColor; stroke: none; }
 .youtube-icon svg { fill: currentColor; stroke: none; }
 .youtube-icon svg .cutout { fill: var(--purple); }
-.welcome { text-align: center; align-self: center; padding: 20px 0 4px; }
+.welcome { text-align: center; align-self: center; justify-self: center; width: 100%; padding: 20px 0 4px; }
 .welcome h2 { margin: 0 0 22px; font-size: 22px; font-weight: 600; }
-.welcome p { margin: 4px 0; font-size: clamp(15px, 1.5vw, 20px); line-height: 1.35; }
+.welcome p { display: block; width: 100%; margin: 4px 0; text-align: center; font-size: clamp(15px, 1.5vw, 20px); line-height: 1.35; }
 .tiny-heart { padding-left: 5px; font-size: 22px; }
 .decoration-frame {
   width: min(100%, 230px);
@@ -208,7 +210,7 @@ a { color: inherit; }
   .decoration-frame .slot-label { font-size: 13px; }
   .welcome { padding: 24px 0 10px; }
   .welcome h2 { margin-bottom: 12px; font-size: 20px; }
-  .welcome p { font-size: 15px; }
+  .welcome p { width: 100%; text-align: center; font-size: 15px; }
   .heart-divider { margin: 26px 0 24px; }
   .divider-line { border-top-width: 3px; }
   .divider-heart { min-width: 92px; padding: 0 7px; font-size: 17px; }
