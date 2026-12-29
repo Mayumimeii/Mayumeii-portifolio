@@ -1,11 +1,11 @@
 /* Mayumeii_ — visual styles based on the supplied desktop mockup.
    Main colors, sizes and spacing are grouped here for easy editing. */
 :root {
-  --purple: #75629d;
-  --blue: #596f9f;
-  --pale-blue: #e0ebf4;
+  --purple: ##7f5aa3;
+  --blue: #5a72a3;
+  --pale-blue: #dfe9f2;
   --pale-blue-hover: #edf4fa;
-  --ink: #6d7fa2;
+  --ink: #dfe9f2;
   --white: #fff;
   --serif: "Noticia Text", Georgia, serif;
   --display: "Kelin Eator", "Noticia Text", Georgia, serif;
