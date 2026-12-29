@@ -1,14 +1,14 @@
 /* Mayumeii_ — visual styles based on the supplied desktop mockup.
    Main colors, sizes and spacing are grouped here for easy editing. */
 :root {
-  --purple: #75629d;
-  --blue: #596f9f;
-  --pale-blue: #e0ebf4;
-  --pale-blue-hover: #edf4fa;
-  --ink: #6d7fa2;
+  --purple: #7f5aa3;
+  --blue: #5a72a3;
+  --pale-blue: #dfe9f2;
+  --pale-blue-hover: #dfe9f2;
+  --ink: #5a72a3;
   --white: #fff;
-  --serif: "Gelasio", Georgia, serif;
-  --display: "Bodoni Moda", "Times New Roman", serif;
+  --serif: "Noticia Text", Georgia, serif;
+--display: "Georgia", "Times New Roman", serif;
 }
 
 * { box-sizing: border-box; }
