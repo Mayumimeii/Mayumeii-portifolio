@@ -5,5 +5,5 @@ const MAYUMEII_LINKS = {
   artistree: "https://artistree.io/mayumeii",
   kofi: "https://ko-fi.com/mayumeii_",
   vgen: "https://vgen.co/Mayumeii_",
-  email: "mayumeii.gloo@gmail.com"
+  email: "mailto:mayumeii.gloo@gmail.com"
 };
