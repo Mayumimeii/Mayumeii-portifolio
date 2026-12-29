@@ -36,7 +36,7 @@ a { color: inherit; }
 .identity { display: flex; align-items: center; gap: 24px; min-width: 0; }
 .profile-frame {
   width: 126px;
-  height: 166px;
+  height: 126px;
   flex: 0 0 126px;
   border-radius: 50%;
 }
@@ -195,7 +195,7 @@ a { color: inherit; }
   .landing { width: min(100% - 30px, 430px); padding-top: 20px; }
   .hero { grid-template-columns: 1fr 112px; gap: 12px; }
   .identity { gap: 12px; }
-  .profile-frame { width: 82px; height: 108px; flex-basis: 82px; }
+  .profile-frame { width: 82px; height: 82px; flex-basis: 82px; border-radius: 50% }
   .identity-copy h1 { font-size: clamp(25px, 7vw, 34px); letter-spacing: -1.4px; }
   .social-link { width: 25px; height: 25px; }
   .decoration-frame { width: 112px; height: 112px; border-radius: 13px; }
